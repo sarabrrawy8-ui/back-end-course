@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Page</title>
+    <link rel="stylesheet" href="style.css">
+        <script src="main.js" defer ></script>
+</head>
+<body>
+
+    <div class="navbar">
+        <h1>Activity</h1>
+        <input type="text" class="search-bar" placeholder="Search">
+        <button class="login-btn" onclick="toggleLogin(this)">Login</button>
+    </div>
+
+    <div class="main-container">
+
+        <div class="left-column">
+            
+            <div class="card">
+                <div class="card-content">
+                    <h2>Welcome</h2>
+                    <p class="italic-text">noun</p>
+                    <p class="italic-text">Plural: <i>Engineers</i></p>
+                    <button class="yellow-btn" onclick="showAlert()">13 likes</button>
+                </div>
+                <div class="card-definition">
+                    <p>A practitioner skilled in the <a href="#">Japanese art of ninjutsu</a></p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h2>Engineer</h2>
+                    <p class="italic-text">noun</p>
+                    <p class="italic-text">Plural: <i>Engineers</i></p>
+                    <button class="yellow-btn" onclick="showAlert()">37 likes</button>
+                </div>
+                <div class="card-definition">
+                    <p>A programmer who breaks down problems with <a href="#">Zen-like</a> focus</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="right-column">
+            <h3>JavaScript is defined by YOU</h3>
+            <button class="green-btn" onclick="removeButton(this)">Add Definition</button>
+        </div>
+
+    </div>
+
+    <div class="user-card">
+        <div class="user-header">
+            <h3>Some User <span id="like-counter">3</span> like(s)</h3>
+            <button class="yellow-btn" onclick="increaseLike()">Like</button>
+        </div>
+        <p>This is some filer text, it can say anything we like</p>
+    </div>
+
+
+</body>
+</html>
